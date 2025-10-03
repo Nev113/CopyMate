@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Rubik, Work_Sans } from "next/font/google";
 import "./globals.css";
+import NextAuthSessionProvider from "./session-provider";
+
 const rubik = Rubik({
   variable: "--font-rubik",
   subsets: ["latin"],
@@ -26,7 +28,7 @@ export default function RootLayout({
       <body
         className={`${rubik.variable} ${workSans.variable} antialiased max-w-[860px] m-auto mt-10`}
       >
-        {children}
+        <NextAuthSessionProvider>{children}</NextAuthSessionProvider>
       </body>
     </html>
   );

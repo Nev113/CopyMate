@@ -5,6 +5,10 @@ import StartedChat from "@/components/startedChat";
 import frameServ from "../public/frame-serv1.svg";
 import bg2 from "../public/background-2.png";
 import features2 from "../public/features-2.jpg";
+import feature1Items from "../public/items-feature-1.png";
+import feature2Items from "../public/items-feature-2.png";
+import feature3Items from "../public/items-feature-3.png";
+import Footer from "@/components/footer";
 
 export default function Home() {
   return (
@@ -115,6 +119,77 @@ export default function Home() {
           </div>
         </div>
       </div>
+      <div className="relative min-h-screen m-auto flex justify-center mt-20">
+        <div className="absolute rounded-[36px] p-5 top-[-20px] px-15 py-10 shadow-xl border-1 border-gray-300 m-auto flex items-center flex-col gap-3 bg-white">
+          <div className="w-[20%] h-[16px] rounded-full bg-radial-t inset-shadow-white inset-shadow-sm"></div>
+          <h3 className="text-gray-900 font-semibold text-xl">
+            Layanan Yang Kami Sediakan
+          </h3>
+          <div className="mt-10 flex flex-row gap-3 *:bg-gradient-to-tl *:from-blue-400 *:to-indigo-500 *:p-2 *:rounded-4xl *:shadow-lg *:border odd:t-[-20px] *:border-gray-300 *:max-w-[240px]">
+            <div>
+              <Image
+                src={feature1Items}
+                className="object-cover rounded-3xl w-[100%]"
+                alt="prop"
+              />
+              <div className="text-center font-semibold text-md text-white pt-2">
+                Headline Generator
+              </div>
+            </div>
+            <div>
+              <Image
+                src={feature2Items}
+                className="object-cover rounded-3xl w-[100%]"
+                alt="prop"
+              />
+              <div className="text-center font-semibold text-md text-white pt-2">
+                Social Media Caption
+              </div>
+            </div>
+            <div>
+              <Image
+                src={feature3Items}
+                className="object-cover rounded-3xl w-[100%]"
+                alt="prop"
+              />
+              <div className="text-center font-semibold text-md text-white pt-2">
+                Custom Prompt
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-row gap-[100px] -mt-[150px] mb-[100px]">
+        <div className="flex flex-col justify-start items-start">
+          <h1 className="font-semibold text-sm leading-12 text-[60px] text-gray-900 mt-20">
+            Pertanyaan
+            <br />
+            Umum
+          </h1>
+          <p className="text-md text-gray-500">Apa yang ditanyakan?</p>
+        </div>
+        <div className="flex flex-col gap-3 *:p-3 *:bg-white *:rounded-2xl *:shadow-lg *:min-w-[400px] *:border *:border-gray-300 *:cursor-pointer">
+          <div className="flex flex-row gap-4 items-center">
+            <span className="w-[40px] h-[40px] font-semibold text-gray-800 text-center flex justify-center items-center rounded-full bg-gray-300">
+              1
+            </span>
+            Apa Itu CopyMate AI?
+          </div>
+          <div className="flex flex-row gap-4 items-center">
+            <span className="w-[40px] h-[40px] font-semibold text-gray-800 text-center flex justify-center items-center rounded-full bg-gray-300">
+              1
+            </span>
+            Apa Itu CopyMate AI?
+          </div>
+          <div className="flex flex-row gap-4 items-center">
+            <span className="w-[40px] h-[40px] font-semibold text-gray-800 text-center flex justify-center items-center rounded-full bg-gray-300">
+              1
+            </span>
+            Apa Itu CopyMate AI?
+          </div>
+        </div>
+      </div>
+      <Footer />
     </div>
   );
 }
