@@ -6,7 +6,8 @@ import { signIn, signOut, useSession } from "next-auth/react";
 export default function Masuk() {
   const { data: session } = useSession();
   if (session) {
-    console.log(session);
+    window.location.href = "/";
+    return null;
   }
   return (
     <div className="flex flex-col justify-center items-center min-h-screen overflow-hidden w-full">

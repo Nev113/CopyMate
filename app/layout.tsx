@@ -25,6 +25,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <link
+        rel="icon"
+        href="/logo-el.svg"
+        sizes="any"
+        type="image/svg+xml"
+      ></link>
       <body
         className={`${rubik.variable} ${workSans.variable} antialiased max-w-[860px] m-auto mt-10`}
       >

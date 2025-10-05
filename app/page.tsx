@@ -8,6 +8,8 @@ import features2 from "../public/features-2.jpg";
 import feature1Items from "../public/items-feature-1.png";
 import feature2Items from "../public/items-feature-2.png";
 import feature3Items from "../public/items-feature-3.png";
+import featuring1 from "../public/featuring1.png";
+import featuring3 from "../public/featuring3.png";
 import Footer from "@/components/footer";
 
 export default function Home() {
@@ -44,7 +46,12 @@ export default function Home() {
         </div>
         <div className="flex flex-row justify-center items-center gap-6 mt-10">
           <div className="flex flex-col justify-center items-center gap-1">
-            <img src={features2.src} sizes="800px" alt="Features 2" />
+            <Image
+              src={featuring1}
+              width={1020}
+              height={1020}
+              alt="Features 2"
+            />
             <h2 className="text-gray-900 mt-2 font-semibold text-md backdrop-blur-xs text-center">
               AI Copywriting
             </h2>
@@ -54,29 +61,13 @@ export default function Home() {
             </p>
           </div>
           <div className="flex flex-col justify-center items-center gap-1">
-            <div className="bg-slate-300 p-5 pt-10 rounded-3xl min-w-[300px] overflow-hidden max-h-[200px] flex justify-center">
-              <div className="w-[230px] h-[200px] bg-gray-100 rounded-4xl rounded-b-none p-5">
-                <div className="flex flex-row gap-2">
-                  <Image
-                    src={frameServ}
-                    width={50}
-                    height={50}
-                    alt="Icon Feature"
-                  />
-                  <div className="font-semibold text-sm text-gray-300">
-                    Headline Produk
-                    <span className="block font-semibold text-gray-900 text-xl">
-                      Batik Trusmi
-                    </span>
-                  </div>
-                </div>
-                <div className="flex flex-col gap-3 mt-2">
-                  <div className="h-[10px] w-[100%] bg-gray-300 rounded-full"></div>
-                  <div className="h-[10px] w-[100%] bg-gray-300 rounded-full"></div>
-                  <div className="h-[10px] w-[70%] bg-gray-300 rounded-full"></div>
-                </div>
-              </div>
-            </div>
+            <Image
+              src={features2.src}
+              width={1020}
+              height={1020}
+              className="object-cover"
+              alt="Feature 2"
+            />
             <h2 className="text-gray-900 mt-2 font-semibold text-md backdrop-blur-xs text-center">
               Dukungan Multi-Bahasa
             </h2>
@@ -86,29 +77,12 @@ export default function Home() {
             </p>
           </div>
           <div className="flex flex-col justify-center items-center gap-1">
-            <div className="bg-slate-300 p-5 pt-10 rounded-3xl min-w-[300px] overflow-hidden max-h-[200px] flex justify-center">
-              <div className="w-[230px] h-[200px] bg-gray-100 rounded-4xl rounded-b-none p-5">
-                <div className="flex flex-row gap-2">
-                  <Image
-                    src={frameServ}
-                    width={50}
-                    height={50}
-                    alt="Icon Feature"
-                  />
-                  <div className="font-semibold text-sm text-gray-300">
-                    Headline Produk
-                    <span className="block font-semibold text-gray-900 text-xl">
-                      Batik Trusmi
-                    </span>
-                  </div>
-                </div>
-                <div className="flex flex-col gap-3 mt-2">
-                  <div className="h-[10px] w-[100%] bg-gray-300 rounded-full"></div>
-                  <div className="h-[10px] w-[100%] bg-gray-300 rounded-full"></div>
-                  <div className="h-[10px] w-[70%] bg-gray-300 rounded-full"></div>
-                </div>
-              </div>
-            </div>
+            <Image
+              src={featuring3}
+              width={1020}
+              height={1020}
+              alt="Feature 3"
+            />
             <h2 className="text-gray-900 mt-2 font-semibold text-md backdrop-blur-xs text-center">
               Kustomisasi Merek
             </h2>

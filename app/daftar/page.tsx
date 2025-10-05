@@ -4,10 +4,20 @@ import logoElement from "../../public/logo-el.svg";
 import Image from "next/image";
 import { signIn, signOut, useSession } from "next-auth/react";
 import googleLogo from "../../public/google-logo.svg";
+import Cookies from "js-cookie";
+import { useState } from "react";
 export default function Daftar() {
   const { data: session } = useSession();
+  const [username, setUsername] = useState("");
+  const handleSetUserData = (userData: any) => {
+    Cookies.set("user_data", JSON.stringify(userData), { expires: 7 });
+    Cookies.set("username", username, { expires: 7 });
+  };
+
   if (session) {
-    console.log(session);
+    handleSetUserData(session.user);
+    window.location.href = "/";
+    return null;
   }
   return (
     <div className="flex flex-col justify-center items-center min-h-screen overflow-hidden w-full">
@@ -32,10 +42,19 @@ export default function Daftar() {
           type="text"
           className="placeholder:text-sm focus:outline-none h-[40px] text-sm bg-gray-200 rounded-xl w-full px-3 py-2"
           placeholder="John Doe"
+          value={username}
+          onChange={(e) => setUsername(e.target.value)}
         />
         <div
           className="w-[100%] cursor-pointer p-3 text-center font-semibold mt-3 text-gray-900 bg-blue-100 text-sm inset-shadow-sm inset-shadow-white rounded-xl flex flex-row justify-center items-center gap-3"
-          onClick={() => signIn("google")}
+          onClick={() => {
+            if (username.trim()) {
+              Cookies.set("temp_username", username, { expires: 1 });
+              signIn("google");
+            } else {
+              alert("Mohon isi nama akun terlebih dahulu");
+            }
+          }}
         >
           <Image src={googleLogo} sizes="20" alt="Google Logo" /> Masuk dengan
           Google
