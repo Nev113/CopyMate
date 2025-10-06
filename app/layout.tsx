@@ -25,12 +25,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <link
-        rel="icon"
-        href="/logo-el.svg"
-        sizes="any"
-        type="image/svg+xml"
-      ></link>
+      <head>
+        <meta name="dicoding:email" content="nevosangkane446@gmail.com"></meta>
+        <link
+          rel="icon"
+          href="/logo-el.svg"
+          sizes="any"
+          type="image/svg+xml"
+        ></link>
+      </head>
       <body
         className={`${rubik.variable} ${workSans.variable} antialiased max-w-[860px] m-auto mt-10`}
       >

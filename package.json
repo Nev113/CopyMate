@@ -8,7 +8,10 @@
     "start": "next start"
   },
   "dependencies": {
+    "@ai-sdk/amazon-bedrock": "^3.0.30",
+    "@aws-sdk/client-bedrock-runtime": "^3.901.0",
     "@types/js-cookie": "^3.0.6",
+    "ai": "^5.0.60",
     "cookies": "^0.9.1",
     "framer-motion": "^12.23.22",
     "js-cookie": "^3.0.5",
@@ -16,10 +19,13 @@
     "next": "15.5.4",
     "next-auth": "^4.24.11",
     "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react-dom": "19.1.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@tailwindcss/typography": "^0.5.19",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
