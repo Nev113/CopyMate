@@ -22,9 +22,6 @@ export default function Navbar() {
       <div className="flex flex-row gap-5 *:text-md *:font-normal *:text-md *:cursor-pointer items-center">
         <div onClick={() => (window.location.href = "/")}>Home</div>
         <div onClick={() => (window.location.href = "/chat")}>Chat</div>
-        <div onClick={() => (window.location.href = "/tentang-kami")}>
-          Tentang Kami
-        </div>
         {session?.user ? (
           <div className="">
             {session.user?.image ? (
